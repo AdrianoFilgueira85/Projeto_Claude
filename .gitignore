@@ -1,0 +1,6 @@
+*.xlsx
+*.xls
+*.xlsm
+*.ods
+*.csv
+.clasp.json
